@@ -1,0 +1,1 @@
+lo que hace es recibir los mensajes y contestaren un archivo json

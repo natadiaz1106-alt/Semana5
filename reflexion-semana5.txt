@@ -1,0 +1,4 @@
+Cómo podrían las APIs ayudar a que las comunidades compartan información, reportes o alertas de manera organizada
+respuesta:API recibe un mensaje y contesta nuevamente el mensaje en un archivo  json
+
+el POST una aplicacion comunitaria para recibir datos de los miembros de la comunidad ,por ejemplo paryicipacion,revlamos,proyectos, y felicitaciones

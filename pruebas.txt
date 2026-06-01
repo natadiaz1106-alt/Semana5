@@ -1,0 +1,3 @@
+En la ruta/ sale servidor activo
+En la ruta/ sale saludos comunidad
+En la ruta/saludos /juan

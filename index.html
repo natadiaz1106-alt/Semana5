@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    pagina wb para prueba el POST
+    <script>
+        fetch ['/reporte',{
+            method: 'POST', // Indicar el método
+              headers: {
+                  'Content-Type': 'application/json' // Indicar que enviamos JSON
+                    },
+                      body: JSON.stringify(datos) // Convertir el objeto a texto
+                      })
+        }]  body: JSON.stringify(datos) // Convertir el objeto a texto
+        })
+        .then(respuesta => respuesta.json()) // Procesar la respuesta del servidor
+        .then(datosRecibidos => {
+          console.log("Éxito:", datosRecibidos);
+          })
+    </script>
+
+</body>
+</html>
